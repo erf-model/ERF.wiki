@@ -1,4 +1,7 @@
 Future Developments
 ===================
 - Vorticity and Q computation and output in the main code itself rather than having to post-process
-- 
+- Treatment of non-uniform cells
+- Higher spatial order derivatives
+- BC treatment for higher spatial order
+- Ghost cells allocation in the source code based on spatial order chosen as input
