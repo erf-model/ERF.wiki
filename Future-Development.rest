@@ -1,2 +1,4 @@
 Future Developments
 ===================
+- Vorticity and Q computation and output in the main code itself rather than having to post-process
+- 
